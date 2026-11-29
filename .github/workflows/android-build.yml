@@ -39,7 +39,11 @@ jobs:
             "build-tools;${BUILD_TOOLS}" \
             "ndk;${NDK_VERSION}" \
             "cmake;${CMAKE_VERSION}"
-
+      - name: Download Boost 1.77.0
+        run: |
+          curl -L --fail -o boost.tar.gz https://archives.boost.io/release/1.77.0/source/boost_1_77_0.tar.gz
+          tar -xzf boost.tar.gz -C 3rdparty
+          ls 3rdparty/boost_1_77_0/boost/version.hpp
       - name: Build APK
         working-directory: Android
         env:
