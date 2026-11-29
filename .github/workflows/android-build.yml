@@ -7,7 +7,7 @@ on:
 
 env:
   # Sesuai dokumentasi CSMoE. Kalau build gagal soal NDK, ubah di sini.
-  NDK_VERSION: "20.0.5594570"
+  NDK_VERSION: "23.2.8568313"
   CMAKE_VERSION: "3.18.1"
   ANDROID_PLATFORM: "android-29"
   BUILD_TOOLS: "29.0.3"
