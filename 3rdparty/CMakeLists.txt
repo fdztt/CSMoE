@@ -19,7 +19,7 @@ set(DIRECTX OFF CACHE BOOL "" FORCE) # win10 arm dont have dx8
 set(LIBC ON CACHE BOOL "" FORCE) # win10 arm dont have dx8
 set(HIDAPI OFF CACHE BOOL "" FORCE) # win10 arm dont have dx8
 set(SDL_CMAKE_DEBUG_POSTFIX "" CACHE STRING "" FORCE)
-add_subdirectory(sdl2 EXCLUDE_FROM_ALL)
+add_subdirectory(SDL2 EXCLUDE_FROM_ALL)
 target_link_libraries(3rdparty-sdl2 INTERFACE SDL2-static)
 if(IOS OR ANDROID)
 	target_link_libraries(3rdparty-sdl2 INTERFACE SDL2main)
